@@ -1,0 +1,15 @@
+{
+  "verzio": 1,
+  "kajak": [
+    {"nev": "Zabkása bogyós gyümölccsel (50g zab + víz/sovány tej)", "kcal": 280, "feherje": 10, "szenhidrat": 45, "zsir": 5, "tag": "reggeli"},
+    {"nev": "Egy közepes alma és 10 szem mandula",  "kcal": 160, "feherje": 3, "szenhidrat": 20, "zsir": 8, "tag": "tízórai"},
+    {"nev": "Grillezett csirkemell (150g) barna rizzsel és párolt brokkolival",      "kcal": 450, "feherje": 40, "szenhidrat": 40, "zsir": 10, "tag": "ebéd"},
+    {"nev": "Natúr görög joghurt (150g) egy kevés fahéjjal",      "kcal": 120, "feherje": 12, "szenhidrat": 6, "zsir": 5, "tag": "uzsonna"},
+    {"nev": "Sült lazac (vagy fehér húsú hal) friss fűszeres salátával",      "kcal": 350, "feherje": 30, "szenhidrat": 8, "zsir": 22, "tag": "vacsora"},
+    {"nev": "Rántotta 4 tojásból, 2 szelet teljes kiőrlésű kenyérrel és sajttal",      "kcal": 650, "feherje": 35, "szenhidrat": 40, "zsir": 38, "tag": "reggeli"},
+    {"nev": "Nagy adag zabkása (80g zab), banánnal, mogyoróvajjal (2 ek.)",      "kcal": 520, "feherje": 18, "szenhidrat": 75, "zsir": 18, "tag": "tízórai"},
+    {"nev": "Marhahúsos ragu (150g hús) durumtésztával (100g szárazon)",      "kcal": 750, "feherje": 45, "szenhidrat": 85, "zsir": 25, "tag": "ebéd"},
+    {"nev": "Túrókrém (250g félzsíros túró) mézzel és egy marék dióval",      "kcal": 420, "feherje": 32, "szenhidrat": 30, "zsir": 20, "tag": "uzsonna"},
+    {"nev": "Sült csirkecomb (2 db) édesburgonyával (250g) és salátával",      "kcal": 680, "feherje": 42, "szenhidrat": 60, "zsir": 30, "tag": "vacsora"}
+  ]
+}

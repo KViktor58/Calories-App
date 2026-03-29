@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Calories</string>
+    <string-array name="kategoriak_tomb">
+        <item>Összes</item>
+        <item>Reggeli</item>
+        <item>Tízórai</item>
+        <item>Ebéd</item>
+        <item>Uzsonna</item>
+        <item>Vacsora</item>
+    </string-array>
+</resources>

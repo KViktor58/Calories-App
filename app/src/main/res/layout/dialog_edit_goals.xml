@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Kalória cél (kcal)" android:textStyle="bold" />
+    <EditText android:id="@+id/editKcal" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:hint="2000" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fehérje cél (g)" android:textStyle="bold" android:layout_marginTop="12dp" />
+    <EditText android:id="@+id/editProtein" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:hint="150" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Szénhidrát cél (g)" android:textStyle="bold" android:layout_marginTop="12dp" />
+    <EditText android:id="@+id/editCarbs" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:hint="250" />
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Zsír cél (g)" android:textStyle="bold" android:layout_marginTop="12dp" />
+    <EditText android:id="@+id/editFat" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:hint="70" />
+
+</LinearLayout>
